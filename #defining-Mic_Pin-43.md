@@ -1,0 +1,1 @@
+Mic_Pin receives an auditory input signal, which if one is detected, Mic_Pin will output a visual LED correspondently named Mic_LED.  

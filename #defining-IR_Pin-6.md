@@ -1,3 +1,3 @@
 Functionality of IR_Pin 6:
 
-Allows the robot to detect 
+Returns a digital read that determines if a fire is detected or not.

@@ -1,0 +1,1 @@
+The following is a list of pin-outs for the robot (from an Arduino Mega).
